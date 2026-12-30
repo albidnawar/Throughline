@@ -1,0 +1,28 @@
+name: PM feedback
+description: You tried Throughline. Tell us what worked and what didn't.
+labels: [feedback]
+body:
+  - type: textarea
+    id: role
+    attributes:
+      label: Your context
+      description: Your role and company size. No names needed.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try?
+    validations:
+      required: true
+  - type: textarea
+    id: useful
+    attributes:
+      label: What was useful?
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What was confusing, missing or wrong?
+  - type: dropdown
+    id: again
+    attributes:
+      label: Would you use it for a real decision?
+      options: ["Yes", "Maybe", "No"]

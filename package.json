@@ -1,0 +1,21 @@
+{
+  "name": "throughline",
+  "private": true,
+  "description": "Link every product decision to the evidence behind it and the outcome after it.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter web test:e2e",
+    "db:generate": "pnpm --filter @throughline/db generate",
+    "db:migrate": "pnpm --filter @throughline/db migrate",
+    "db:seed": "pnpm --filter @throughline/db seed"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "packageManager": "pnpm@10.17.1"
+}
